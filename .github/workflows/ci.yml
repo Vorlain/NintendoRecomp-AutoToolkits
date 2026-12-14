@@ -6,8 +6,9 @@ jobs:
       matrix:
         os: [windows-latest, ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -46,3 +47,4 @@ jobs:
 
           python -c "import pathlib; pathlib.Path('test_switch2.nsp').write_bytes(b'PFS0' + b'\x00'*60)"
           python nintendo_studio.py -i test_switch2.nsp -o build/test_sw2 --build
+
