@@ -1,3 +1,5 @@
+[![PayPal](https://shields.io)](https://paypal.me/DurstTerr)
+
 ﻿# NintendoRecomp-AutoToolkits (NES • SNES • GB/GBC • GBA • N64 • DS • 3DS • GameCube • Wii • Wii U • Switch • Switch 2)
 
 A cross-platform (**Windows • Linux • macOS Intel & Apple Silicon**) C++20 and Python static recompilation monorepo covering **all 12 Nintendo home consoles and handhelds** under one universal auto-detect launcher (`NintendoStudio`).
@@ -54,6 +56,3 @@ All toolkits, hub launchers, and host runtimes support **macOS** natively alongs
    chmod +x **/*.command
    python3 <toolkit>.py -i <input_rom_or_iso> -o <output_dir> --build
    ```
-
-## Support
-[![PayPal](https://shields.io)](https://paypal.me/DurstTerr)
